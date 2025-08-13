@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .outer{
+            margin: 30px 50px;
+            background-color: grey;
+            height: 300px;
+            width:200px
+        }
+        .outer>.inner>.box{
+                display: block;
+                width: 100%;
+        }
+        .outer>.inner>.ex{
+            height: 290px;
+            background-color: darkred;
+            margin: 20px;
+            margin-top: 50px;
+        }
+    </style>
+    <div class="outer">
+        <div class="inner">
+            <div class="ex">
+            <button class="box">box1</button>
+            <button class="box">box2</button>
+            <button class="box">box3</button>
+            <button class="box">box4</button>
+        </div>
+    </div></div>
+</body>
+</html>
